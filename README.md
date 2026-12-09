@@ -1,4 +1,4 @@
-# Storage Estimator
+# Storage Estimator - Feature Version
 
 ## Purpose
 A small Python program (from CS-117 Lab 10) that estimates how much storage space a collection of photos, videos and documents needs.
